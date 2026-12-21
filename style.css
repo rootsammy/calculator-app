@@ -18,7 +18,7 @@
 [data-theme="light"] {
     --main-bg: hsl(0, 0%, 90%);
     --toggle-bg: hsl(0, 5%, 81%);
-    --screen-bg: hsl(0, 0%, 93%);
+    --screen-bg: hsl(0, 5%, 81%);
 
     --key-bg-navy: hsl(185, 42%, 37%);
     --key-shadow-navy: hsl(185, 58%, 25%);
@@ -146,6 +146,8 @@
     display: flex;
     align-items: center;
     justify-content: right;
+    /* overflow-x: scroll; */
+    white-space: nowrap;
 }
 
 .input-div input {
